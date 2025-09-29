@@ -1,0 +1,3 @@
+mutation CreateUser($name: String!, $createdAt: Timestamp!) @auth(level: PUBLIC) {
+  user_insert(data: { name: $name, createdAt: $createdAt })
+}

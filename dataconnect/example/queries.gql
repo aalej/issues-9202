@@ -1,0 +1,7 @@
+query ListEverything @auth(level: PUBLIC) {
+    users {
+        id,
+        name,
+        createdAt
+    }
+}
